@@ -2,9 +2,8 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState, useCallback } from "react";
-import { ArrowRight, MessageSquare } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-import { WHATSAPP_LINKS } from "@/data/projetos";
 
 const SLIDES = [
   {
@@ -188,15 +187,6 @@ export default function HeroSlider() {
                   <ArrowRight className="w-4 h-4 text-[#00C8FF]" />
                 </Link>
 
-                <a
-                  href={WHATSAPP_LINKS.geral}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-[#0066FF] to-[#00C8FF] transition-all duration-300 shadow-[0_4px_25px_rgba(0,200,255,0.4)] hover:shadow-[0_6px_30px_rgba(0,200,255,0.6)] hover:-translate-y-0.5 hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00C8FF]"
-                >
-                  <MessageSquare className="w-4 h-4" />
-                  <span>Conversar no WhatsApp</span>
-                </a>
               </div>
 
               {/* Dots de navegação */}
@@ -301,15 +291,6 @@ export default function HeroSlider() {
               <ArrowRight className="w-4 h-4 text-[#00C8FF]" />
             </Link>
 
-            <a
-              href={WHATSAPP_LINKS.geral}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-[#0066FF] to-[#00C8FF] transition-all duration-300 shadow-[0_4px_25px_rgba(0,200,255,0.4)] hover:-translate-y-0.5 hover:brightness-110 focus:outline-none"
-            >
-              <MessageSquare className="w-4 h-4" />
-              <span>Conversar no WhatsApp</span>
-            </a>
           </div>
 
           <div className="flex items-center justify-center gap-2" role="tablist">

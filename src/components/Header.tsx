@@ -3,8 +3,7 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Menu, X, MessageSquare } from "lucide-react";
-import { WHATSAPP_LINKS } from "@/data/projetos";
+import { Menu, X } from "lucide-react";
 
 const NAV_LINKS = [
   { label: "Início", href: "#inicio" },
@@ -113,19 +112,6 @@ export default function Header() {
             })}
           </nav>
 
-          {/* Desktop Call to Action Button */}
-          <div className="hidden sm:flex items-center gap-3">
-            <a
-              href={WHATSAPP_LINKS.geral}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold text-white bg-gradient-to-r from-[#0066FF] to-[#00C8FF] shadow-[0_0_20px_rgba(0,200,255,0.3)] hover:shadow-[0_0_25px_rgba(0,200,255,0.55)] transition-all duration-300 hover:scale-[1.02] focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#00C8FF] focus-visible:ring-offset-[#030817]"
-            >
-              <MessageSquare className="w-4 h-4" />
-              <span>Falar no WhatsApp</span>
-            </a>
-          </div>
-
           {/* Mobile Menu Trigger Button */}
           <div className="flex sm:hidden items-center gap-2">
             <button
@@ -187,19 +173,9 @@ export default function Header() {
           })}
         </nav>
 
-        {/* Mobile Action Button */}
+        {/* Mobile contact information */}
         <div className="pt-6 border-t border-white/10">
-          <a
-            href={WHATSAPP_LINKS.geral}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => setIsMobileMenuOpen(false)}
-            className="w-full flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-[#0066FF] to-[#00C8FF] shadow-[0_0_20px_rgba(0,200,255,0.4)]"
-          >
-            <MessageSquare className="w-4 h-4" />
-            <span>Falar no WhatsApp</span>
-          </a>
-          <p className="text-center text-xs text-[#AAB8CD] mt-4">
+          <p className="text-center text-xs text-[#AAB8CD]">
             (65) 99692-3551 • Atendimento personalizado
           </p>
         </div>
