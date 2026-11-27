@@ -47,7 +47,7 @@ export const projetos: Projeto[] = [
       "Solução digital para uma empresa do setor de motocicletas, reunindo apresentação de produtos e recursos de gestão para apoiar as atividades do negócio.",
     etiquetas: ["E-commerce", "Gestão", "Motocicletas"],
     imagem: "/imagens/projetos/tecnomotos.png",
-    linkPublico: "https://tecnomotos-jdsx.vercel.app/",
+    linkPublico: "https://tecnomotos-tga.vercel.app/",
     emBreve: false,
     destaque: true,
   },
