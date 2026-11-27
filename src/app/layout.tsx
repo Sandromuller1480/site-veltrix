@@ -55,10 +55,10 @@ export const metadata: Metadata = {
       "A VELTRIX desenvolve sites, aplicativos e sistemas personalizados, unindo tecnologia e design para transformar ideias em soluções digitais.",
     images: [
       {
-        url: "/imagens/marca/banner-completo-veltrix.png",
-        width: 1942,
-        height: 809,
-        alt: "VELTRIX - Tecnologia com Identidade",
+        url: "/imagens/marca/emblema-veltrix.png",
+        width: 1200,
+        height: 1200,
+        alt: "Emblema da VELTRIX com lâmpada colorida",
       },
     ],
   },
@@ -67,15 +67,15 @@ export const metadata: Metadata = {
     title: "VELTRIX | Desenvolvimento de Sites, Aplicativos e Sistemas",
     description:
       "A VELTRIX desenvolve sites, aplicativos e sistemas personalizados, unindo tecnologia e design para transformar ideias em soluções digitais.",
-    images: ["/imagens/marca/banner-completo-veltrix.png"],
+    images: ["/imagens/marca/emblema-veltrix.png"],
   },
   icons: {
     icon: [
       { url: "/favicon.png", sizes: "64x64", type: "image/png" },
-      { url: "/imagens/marca/simbolo-veltrix-transparente.png", sizes: "192x192", type: "image/png" },
+      { url: "/imagens/marca/emblema-veltrix.png", sizes: "1200x1200", type: "image/png" },
     ],
     apple: [
-      { url: "/imagens/marca/simbolo-veltrix-transparente.png", sizes: "180x180", type: "image/png" },
+      { url: "/apple-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
   robots: {
