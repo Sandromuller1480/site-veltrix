@@ -5,6 +5,38 @@ import { useEffect, useRef, useState, useCallback } from "react";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 
+function InstagramIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.5" cy="6.5" r="0.75" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+function FacebookIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      className={className}
+      aria-hidden="true"
+    >
+      <path d="M13.8 22v-8.1h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.7-1.6h1.7V4.2c-.3 0-1.3-.2-2.6-.2-2.6 0-4.4 1.6-4.4 4.5v2.2H7.3v3.2h2.9V22h3.6Z" />
+    </svg>
+  );
+}
+
 const SLIDES = [
   {
     id: "sites",
@@ -220,6 +252,37 @@ export default function HeroSlider() {
             </div>
           </div>
         </div>
+
+        <aside
+          className="absolute bottom-8 right-24 xl:right-28 z-30 flex items-center gap-3 rounded-full border border-white/10 bg-[#07142B]/80 px-4 py-2.5 shadow-[0_8px_30px_rgba(0,0,0,0.35)] backdrop-blur-md"
+          aria-label="Redes sociais da VELTRIX"
+        >
+          <span className="text-xs font-medium text-[#C8D8EC]">
+            Siga a VELTRIX nas redes sociais
+          </span>
+          <div className="flex items-center gap-2">
+            <a
+              href="https://www.instagram.com/veltrix.dev.web/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Seguir a VELTRIX no Instagram"
+              title="Instagram da VELTRIX"
+              className="inline-flex size-9 items-center justify-center rounded-full border border-[#00C8FF]/30 bg-[#030817]/80 text-[#00C8FF] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#00C8FF] hover:bg-[#00C8FF]/15 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00C8FF]"
+            >
+              <InstagramIcon className="size-4" />
+            </a>
+            <a
+              href="https://www.facebook.com/profile.php?id=61590491814910"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Seguir a VELTRIX no Facebook"
+              title="Facebook da VELTRIX"
+              className="inline-flex size-9 items-center justify-center rounded-full border border-[#0066FF]/40 bg-[#030817]/80 text-[#4D8DFF] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#4D8DFF] hover:bg-[#0066FF]/20 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4D8DFF]"
+            >
+              <FacebookIcon className="size-4" />
+            </a>
+          </div>
+        </aside>
       </div>
 
       {/* ══════════════════════════════════════════════
@@ -319,6 +382,35 @@ export default function HeroSlider() {
               </button>
             ))}
           </div>
+
+          <aside
+            className="mt-8 flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-[#07142B]/80 px-4 py-3 shadow-[0_8px_30px_rgba(0,0,0,0.3)] backdrop-blur-md"
+            aria-label="Redes sociais da VELTRIX"
+          >
+            <span className="text-xs font-medium leading-snug text-[#C8D8EC]">
+              Siga a VELTRIX nas redes sociais
+            </span>
+            <div className="flex shrink-0 items-center gap-2">
+              <a
+                href="https://www.instagram.com/veltrix.dev.web/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Seguir a VELTRIX no Instagram"
+                className="inline-flex size-10 items-center justify-center rounded-full border border-[#00C8FF]/30 bg-[#030817]/80 text-[#00C8FF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00C8FF]"
+              >
+                <InstagramIcon className="size-5" />
+              </a>
+              <a
+                href="https://www.facebook.com/profile.php?id=61590491814910"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Seguir a VELTRIX no Facebook"
+                className="inline-flex size-10 items-center justify-center rounded-full border border-[#0066FF]/40 bg-[#030817]/80 text-[#4D8DFF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4D8DFF]"
+              >
+                <FacebookIcon className="size-5" />
+              </a>
+            </div>
+          </aside>
         </div>
       </div>
 
